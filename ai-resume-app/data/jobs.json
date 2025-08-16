@@ -1,0 +1,157 @@
+[
+  {
+    "name": "software engineer",
+    "company": "",
+    "link": "",
+    "description": "Profil recherché\n🥇 Personne recherchée*\nTu présentes le profil idéal si :\nExpérience\n\nTu as déjà 1 ou 2 expériences significatives en stage.\nTu es en train de terminer tes études dans une top école d’ingénieur.\nTu as déjà une première expérience comme Software/Backend Engineer ou solides projets open source/side‑projects.\nA déjà livré un service ou outil utilisé en prod (même interne).\nHard skills\n\nBon socle algorithmique & design patterns.\nMaîtrise de TypeScript ou Python côté serveur.\nSolide niveau SQL et intérêt pour la data engineering.\nBases CI/CD et cloud (GCP ou AWS) – envie d’en apprendre plus.\nLecture/écriture anglaise fluide (la doc et les PR sont en anglais).",
+    "id": "v9mY6w-G62HxEZFBQh786",
+    "date": "2025-08-16",
+    "status": "success",
+    "resume": {
+      "profile": "Software engineer with 3 years of experience in full-stack development, DevOps, and generative artificial intelligence. Strong expertise in both backend and frontend development, with a solid foundation in machine learning (holding a Master's degree in ML). Holder of 5 AWS certifications, I specialize in deploying scalable cloud infrastructures and integrating AI solutions into production. Curious, detail-oriented, and results-driven, I am committed to innovative, high-impact projects.",
+      "experiences": [
+        {
+          "title": "AI Engineer & MLOPS",
+          "company": "Allianz global investors",
+          "location": "Paris, France",
+          "start_date": "2022",
+          "end_date": "2023",
+          "description": "•Developed a generative AI solution using the RAG (Retrieval-Augmented Generation) method, which improved information access for business teams.\n•Designed robust REST APIs with FastAPI and Python to handle backend calls reliably, reducing server errors.\n•Implemented a dynamic front-end interface using React.js, Redux, and TypeScript, used daily by internal users.\n•Integrated Azure OpenAI and Cognitive Search into the backend to enrich AI-generated responses and enhance the semantic relevance of results.\n•Deployed the AI infrastructure on Azure following a Clean Architecture and CQRS approach, ensuring high availability and smooth scalability.\n•Set up performance monitoring with Datadog to detect AI model anomalies, ensuring stability in production.\n•Automated cloud infrastructure with Terraform for fast and reproducible deployments, reducing rollout time by 60%.\n•Created an internal Python library to centralize calls to AI services, reused in other internal projects.\n•Documented technical processes on Confluence, facilitating the onboarding of new developers.\n•Contributed to AI governance by co-authoring IRG documents, ensuring compliance with internal guidelines."
+        },
+        {
+          "title": "Software developer, Backend-Heavy",
+          "company": "Masarat App - CDI",
+          "location": "Rabat, Morocco",
+          "start_date": "2022",
+          "end_date": "2023",
+          "description": "•Developed web and mobile solutions tailored to business needs by combining modern full-stack technologies (Angular, React, Spring Boot, React Native), enabling the delivery of customized products for multiple internal departments and clients.\n•Designed and maintained backend APIs with Laravel (PHP), ensuring performance, security, and scalability.\n•Implemented dynamic interfaces in Angular, then migrated to React to improve maintainability and reduce loading times by 35%.\n•Built cross-platform mobile applications using React Native for a smooth experience on both iOS and Android, reducing development costs by 50%.\n•Integrated complex medical information systems such as Epic, Cerner, and SystmOne using FHIR/HL7 standards and Mirth connectors, ensuring regulatory compliance and interoperability.\n•Implemented ETL pipelines for processing structured and unstructured medical data, improving data quality consumed by business systems.\n•Developed specific desktop applications in C#/.NET for critical medical and administrative environments.\n•Automated cloud deployment using Terraform and AWS services (EC2, S3, etc.), enabling more reliable and reproducible infrastructure management.\n•Documented technical processes on Confluence to support knowledge sharing and reduce onboarding time.\n•Participated in project management via Jira by creating tickets, planning releases, and coordinating with teams, which improved delivery pace and project transparency."
+        },
+        {
+          "title": "Software developer - Stage",
+          "company": "We beautiful minds",
+          "location": "Casablanca, Morocco",
+          "start_date": "2021",
+          "end_date": "2022",
+          "description": "•Implemented a full end-to-end SaaS web application, from design to production, delivered on time with full functional coverage.\n•Developed a modern user interface with React.js and Redux to ensure smooth navigation across all devices, increasing user engagement.\n•Designed the backend architecture with Spring Boot to ensure robustness, security, and scalability of the application, supporting over 1,000 active users.\n•Contributed to agile project management using Trello and Scrum rituals—daily stand-ups, sprint planning, and reviews—ensuring consistent and predictable sprint deliveries.\n•Participated in UX/UI design in collaboration with designers using Adobe XD, ensuring visual consistency and an intuitive user experience."
+        }
+      ],
+      "education": [
+        {
+          "degree": "Master's degree",
+          "school": "Paris Cité University",
+          "start_date": "2023",
+          "end_date": "present",
+          "description": "The Master's degree prepares students for careers in Machine Learning, Artificial Intelligence and Data Science. It covers various skills such as machine learning methods, statistics, linear algebra, data engineering, programming (especially with R and Python), unstructured data management, Big data, the cloud, business intelligence, and various fields of application such as Text-mining, NLP, computer vision, neural networks and bioinformatics."
+        },
+        {
+          "degree": "Bachelor's degree",
+          "school": "National Institute of Postes and Telecommunication",
+          "start_date": "2019",
+          "end_date": "2022",
+          "description": "The multi-disciplinary training provided by the INPT, focused on learning to innovate and be creative, gives graduates the intellectual assets and adaptability to tackle a wide range of professions."
+        }
+      ],
+      "skills": [
+        "Python",
+        "JavaScript",
+        "Java",
+        "AWS (EC2, S3, Lambda, CloudFormation, SQS)",
+        "Azure (OpenAI, Functions, Blob, SQL)",
+        "Docker",
+        "Kubernetes",
+        "Helm",
+        "GitLab CI/CD",
+        "DDD",
+        "CQRS",
+        "Clean Architecture",
+        "Microservices",
+        "React",
+        "Angular",
+        "TypeScript",
+        "Python (Flask, FastAPI)",
+        "Node.js",
+        "Laravel",
+        "Spring Boot",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "Datadog",
+        "JUnit",
+        "Unit Testing",
+        "TDD",
+        "Code Review"
+      ]
+    }
+  },
+  {
+    "name": "Google",
+    "company": "Google LLC",
+    "link": "https://careers.google.com/",
+    "description": "Global technology company specializing in internet-related services and products, including search, cloud computing, software, and hardware.",
+    "id": "QV839WmpQhaJGNR2PvXZd",
+    "date": "2025-08-15",
+    "status": "ready",
+    "resume": {
+      "profile": "Innovative software engineer with 5+ years of experience in developing scalable web applications and AI-powered solutions. Skilled in Python, JavaScript, and cloud infrastructure.",
+      "experiences": [
+        {
+          "title": "Software Engineer",
+          "company": "Google",
+          "location": "Mountain View, CA",
+          "start_date": "2022-01",
+          "end_date": "Present",
+          "description": "Developed and maintained web applications using Python and Angular. Implemented AI models for search optimization, improving performance by 20%."
+        },
+        {
+          "title": "Frontend Developer",
+          "company": "TechStart",
+          "location": "San Francisco, CA",
+          "start_date": "2020-06",
+          "end_date": "2021-12",
+          "description": "Built responsive UI components with React and TypeScript. Collaborated with UX designers to enhance user experience."
+        }
+      ],
+      "education": [
+        {
+          "degree": "Master of Science in Computer Science",
+          "school": "Stanford University",
+          "start_date": "2018-09",
+          "end_date": "2020-06",
+          "description": "Specialized in Artificial Intelligence and Machine Learning."
+        },
+        {
+          "degree": "Bachelor of Science in Computer Engineering",
+          "school": "University of California, Berkeley",
+          "start_date": "2014-09",
+          "end_date": "2018-06",
+          "description": "Focused on software development and cloud technologies."
+        }
+      ],
+      "skills": [
+        "Python",
+        "JavaScript",
+        "Angular",
+        "React",
+        "Machine Learning",
+        "AWS",
+        "Docker"
+      ],
+      "certifications": [
+        {
+          "name": "AWS Certified Solutions Architect",
+          "date": "2023-05"
+        },
+        {
+          "name": "Google Cloud Professional Data Engineer",
+          "date": "2024-01"
+        }
+      ],
+      "projects": [
+        {
+          "name": "AI Resume Generator",
+          "description": "Built a web app that generates professional resumes using AI models, improving user resume quality and saving time."
+        }
+      ]
+    }
+  }
+]
